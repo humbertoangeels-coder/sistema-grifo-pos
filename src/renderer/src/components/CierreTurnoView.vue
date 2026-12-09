@@ -13,11 +13,7 @@ const props = defineProps<{
 }>()
 
 
-const emit = defineEmits<{
-  (e: 'ver-ticket', venta: Venta): void
-  (e: 'recargar'): void
-  (e: 'turno-cerrado'): void
-}>()
+
 
 const { t } = useI18n()
 const confirmando = ref<boolean>(false)
